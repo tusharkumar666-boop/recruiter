@@ -12,14 +12,16 @@ import org.openqa.selenium.TakesScreenshot;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.testng.annotations.BeforeClass;
+import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.AfterClass;
+import org.testng.annotations.AfterMethod;
 
 public class BaseClass {
 
     public static WebDriver driver;
     public Properties p;
 
-    @BeforeClass
+    @BeforeMethod
     public void setup() throws IOException {
 
         FileReader reader = new FileReader("./src/test/resources/config.properties");
@@ -29,11 +31,11 @@ public class BaseClass {
         driver = new ChromeDriver();
         driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
         driver.manage().window().maximize();
-
+    
         driver.get(p.getProperty("appURL"));
     }
 
-    @AfterClass
+    @AfterMethod
     public void tearDown() {
         driver.quit();
     }

@@ -8,15 +8,13 @@
     <parameter name="os" value="ubuntu"/>
     <parameter name="browser" value="chrome"/>
     <classes>
-      <class name="testcases.LoginTest">
+      <class name="testcases.AddStudentTest">
         <methods>
-          <include name="verifyLoginWithInvalidEmail"/>
           <include name="tearDown"/>
-          <include name="verifyLoginWithInvalidCreds"/>
-          <include name="verifyLoginWithInvalidPassword"/>
+          <include name="verifyaddstudentwithvalidcred"/>
           <include name="setup"/>
         </methods>
-      </class> <!-- testcases.LoginTest -->
+      </class> <!-- testcases.AddStudentTest -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [Suite] -->

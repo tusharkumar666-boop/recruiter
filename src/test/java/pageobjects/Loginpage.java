@@ -25,6 +25,7 @@ public class Loginpage extends BasePage{
 	@FindBy(xpath="//a[normalize-space()='Next']") WebElement nextbtn;
 	@FindBy(xpath="//*[@id=\"wzrk-cancel\"]") WebElement skipbtn;
 	@FindBy(xpath="//*[contains(@class,'rec-dashboard-header-title')]") WebElement verifyheading;
+	@FindBy(xpath="//*[contains(text(),'These credentials do not match our records.')]")WebElement errorMessage;
 	
 	//action methods
 	public void fieldemail(String email)
@@ -56,15 +57,21 @@ public class Loginpage extends BasePage{
 	
 	public void btnskip()
 	{
-	    WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+		try 
+		{
+	    WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(5));
 
 	    wait.until(ExpectedConditions.frameToBeAvailableAndSwitchToIt(
 	        By.xpath("//iframe[contains(@id,'wiz-iframe-intent')]")
-	    ));
+	 ));
 
-	    wait.until(ExpectedConditions.elementToBeClickable(skipbtn)).click();
-
+	    wait.until(ExpectedConditions.elementToBeClickable(By.id("wzrk-cancel"))).click();
 	    driver.switchTo().defaultContent();
+	    System.out.println("Skip clicked");
+		}catch(Exception e) {
+		driver.switchTo().defaultContent();
+        System.out.println("Skip not found, continuing");
+    }
 	}
 	
 	
@@ -77,6 +84,12 @@ public class Loginpage extends BasePage{
 	    return wait.until(ExpectedConditions.visibilityOf(verifyheading)).getText();
 	}
 	
+	
+	public String getErrorMessage()
+	{
+	    WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+	    return wait.until(ExpectedConditions.visibilityOf(errorMessage)).getText().trim();
+	}
 	
 	
 //	public  String getheading()
