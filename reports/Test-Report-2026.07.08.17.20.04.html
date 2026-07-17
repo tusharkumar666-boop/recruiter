@@ -1,0 +1,801 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>opencart Automation Report</title>
+<link rel="apple-touch-icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@ce8b10435bcbae260c334c0d0c6b61d2c19b6168/spark/css/spark-style.css" rel="stylesheet" />
+<link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@7cc78ce/spark/js/jsontree.js"></script>
+<style type="text/css"></style></head><body class="spa -report dark">
+  <div class="app">
+    <div class="layout">
+<div class="header navbar">
+<div class="vheader">
+<div class="nav-logo">
+<a href="#">
+<div class="logo" style="background-image: url('https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png')"></div>
+</a>
+</div>
+<ul class="nav-left">
+<li class="search-box">
+<a class="search-toggle" href="#">
+<i class="search-icon fa fa-search"></i>
+<i class="search-icon-close fa fa-close"></i>
+</a>
+</li>
+<li class="search-input"><input id="search-tests" class="form-control" type="text" placeholder="Search..."></li>
+</ul>
+<ul class="nav-right">
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">opencart Functional Testing</span></a>
+</li>
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">Jul 8, 2026 05:20:04 PM</span></a>
+</li>
+</ul>
+</div>
+</div><div class="side-nav">
+<div class="side-nav-inner">
+<ul class="side-nav-menu">
+<li class="nav-item dropdown" onclick="toggleView('test-view')">
+<a id="nav-test" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-list"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('dashboard-view')">
+<a id="nav-dashboard" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-bar-chart"></i></span>
+</a>
+</li>
+</ul>
+</div>
+</div>      <div class="vcontainer">
+        <div class="main-content">
+<div class="test-wrapper row view test-view">
+  <div class="test-list">
+    <div class="test-list-tools">
+<ul class="tools pull-left">
+<li><a href="#"><span class="font-size-14">Tests</span></a></li>
+</ul>
+<ul class="tools text-right">
+<li class="dropdown">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-exclamation-circle"></i></a>
+<ul id="status-toggle" class="dropdown-menu dropdown-md p-v-0">
+<a class="dropdown-item" status="fail" href="#"><span>Fail</span><span class="status danger"></span></a>
+<div class="dropdown-divider"></div>
+<a status="clear" class="dropdown-item" href="#"><span>Clear</span><span class="pull-right"><i class="fa fa-close"></i></span></a>
+</ul>
+</li>
+</ul>
+</div>    <div class="test-list-wrapper scrollable">
+      <ul class="test-list-item">
+        <li class="test-item"  status="fail" test-id="1"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">firststudent</p>
+            <p class="text-sm">
+              <span>5:20:21 PM</span> / <span>00:00:00:317</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">firststudent</h5>
+<span class='badge badge-success'>07.08.2026 5:20:21 PM</span>
+<span class='badge badge-danger'>07.08.2026 5:20:21 PM</span>
+<span class='badge badge-default'>00:00:00:317</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=1</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div>    <div class="row mb-3"><div class="col-md-3">
+    
+
+<img data-featherlight='/home/adventus-user/eclipse-workspace/recruiter/screenshots/firststudent.png' src="/home/adventus-user/eclipse-workspace/recruiter/screenshots/firststudent.png">
+  
+    
+
+    </div></div>
+<div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>5:20:21 PM</td>
+        <td>
+          firststudent got failed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>5:20:21 PM</td>
+        <td>
+          element click intercepted: Element <div class="adv-side-nav-item__collapse-button isCollapsed" aria-expanded="false" data-v-64a82b6d="">...</div> is not clickable at point (30, 309). Other element would receive the click: <iframe scrolling="no" id="wiz-iframe-intent" style="color-scheme: none; z-index: 2147483647; display:block; height: 100% !important; width: 100% !important;min-height:80px !important;border:0px !important; border-color:none !important;" srcdoc="&lt;html lang=&quot;en&quot;&gt;
+ &lt;head&gt;
+  &lt;style type=&quot;text/css&quot;&gt;body{font-family: -apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Roboto,Oxygen,Ubuntu,Cantarell,&quot;Open Sans&quot;,&quot;Helvetica Neue&quot;,sans-serif;}.CT_InterstitialOuter{display: table;position: fixed;top: 0;left: 0;height: 100%;width: 100%;transform: translateZ(0);}.CT_InterstitialWrapper{display:table-cell;vertical-align:middle}.CT_Interstitial{display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-align:center;-ms-flex-align:center;align-items:center;-webkit-box-pack:center;ms-flex-pack:center;justify-content:center;-webkit-box-orient:vertical;-webkit-box-direction:normal;-ms-flex-direction:column;flex-direction:column;width:100%;max-width:600px;margin-left:auto;margin-right:auto;padding:20px;background-color:undefined;color:undefined;text-align:center;box-sizing:border-box;position:relative;border-radius:8px}.CT_InterstitialClose{cursor:pointer;position:absolute;top:-10px;right:-10px;z-index:2147483647;font-size:18px;font-weight:700;text-decoration:none;width:25px;height:25px;text-align:center;-webkit-appearance:none;line-height:22px;background:#353535;border:2px solid #fff;border-radius:100%;color:#fff}@media only screen and (max-width:768px){.CT_Interstitial{width:85%}}@media only screen and (max-width:480px){.CT_Interstitial{width:80%}}&lt;/style&gt;
+ &lt;/head&gt;
+ &lt;body&gt;
+  &lt;div id=&quot;contentDiv&quot; class=&quot;CT_InterstitialOuter&quot;&gt;
+   &lt;div class=&quot;CT_InterstitialWrapper&quot;&gt;
+    &lt;div class=&quot;CT_Interstitial&quot;&gt;   
+     &lt;meta charset=&quot;UTF-8&quot;&gt; 
+     &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0&quot;&gt; 
+     &lt;meta http-equiv=&quot;X-UA-Compatible&quot; content=&quot;ie=edge&quot;&gt; 
+     &lt;title&gt;CT Web Popup&lt;/title&gt; 
+     &lt;style&gt;
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&amp;display=swap');
+/* fonts */
+:root {
+--header-font-stack: 'DM Sans', helvetica, arial, sans-serif;
+--body-font-stack: 'DM Sans', helvetica, arial, sans-serif;
+}
+/* Box sizing rules */
+*,
+*::before,
+*::after {
+box-sizing: border-box;
+}
+/* Remove default padding */
+ul[class],
+ol[class] {
+padding: 0;
+}
+/* Remove default margin */
+body,
+h1,
+h2,
+h3,
+h4,
+p,
+ul[class],
+ol[class],
+li,
+figure,
+figcaption,
+blockquote,
+dl,
+dd {
+margin: 0;
+}
+/* Set core body defaults */
+body {
+min-height: 100vh;
+scroll-behavior: smooth;
+text-rendering: optimizeSpeed;
+line-height: 1.5;
+}
+/* Remove list styles on ul, ol elements with a class attribute */
+ul[class],
+ol[class] {
+list-style: none;
+}
+/* A elements that don't have a class get default styles */
+a:not([class]) {
+text-decoration-skip-ink: auto;
+}
+/* Make images easier to work with */
+img {
+max-width: 100%;
+display: block;
+}
+/* Natural flow and rhythm in articles by default */
+article&gt;*+* {
+margin-top: 1em;
+}
+/* Inherit fonts for inputs and buttons */
+input,
+button,
+a,
+textarea,
+select {
+font: inherit;
+}
+button,
+a {
+border: none;
+background-color: transparent;
+text-decoration: none;
+}
+button:focus,
+a {
+outline: none;
+}
+h1 { 
+font-weight: 700; 
+line-height: 30px; 
+}
+.overlay {
+display: flex;
+position: fixed;
+top: 0;
+left: 0;
+height: 100vh;
+width: 100vw;
+background-color: rgba(0, 0, 0, 0.7);
+z-index: 99999;
+}
+.modal {
+height: 450px;
+max-width: 900px;
+flex-basis: 900px;
+margin: auto;
+position: relative;
+}
+.modal__slide {
+display: flex;
+height: 450px;
+max-width: 900px;
+flex-basis: 900px;
+margin: auto;
+}
+.modal__image {
+height: 450px;
+max-width: 450px;
+flex-basis: 450px;
+background-size: cover;
+background-repeat: no-repeat;
+background-position: center center;
+}
+.modal__content {
+display: flex;
+flex-direction: column;
+position: relative;
+height: 450px;
+max-width: 450px;
+flex-basis: 450px;
+padding: 110px 60px 60px;
+background-color: #293B4A;
+}
+.modal__cross {
+position: absolute;
+top: 20px;
+right: 20px;
+height: 34px;
+width: 34px;
+z-index: 9999999 !important;
+cursor: pointer;
+}
+.modal__title {
+width: 300px;
+margin-bottom: 10px;
+font-family: var(--header-font-stack);
+font-size: 24px;
+line-height: 1.25;
+color: #fff;
+min-height: 100px;
+}
+.modal__sub-title {
+margin-bottom: 10px;
+font-family: var(--header-font-stack);
+font-size: 16px;
+color: #76848C;
+}
+.modal__text {
+font-family: var(--body-font-stack);
+font-size: 16px;
+color: #fff;
+line-height: 1.25;
+}
+.modal__button-wrap {
+margin-top: auto;
+margin-left: auto;
+}
+.modal__btn {
+font-family: var(--header-font-stack);
+font-weight: 700;
+color: inherit;
+display: inline-block;
+}
+.modal__btn--main {
+margin-left: 10px;
+padding: 8px 16px;
+background-color: #5972F2;
+color: rgb(255, 255, 255);
+font-size: 14px;
+width: 174px;
+text-align: center;
+}
+.modal__btn--secondary {
+padding: 8px 16px;
+border: 1px solid #A8B3B8;
+font-size: 14px;
+}
+.modal__carousel-toggle {
+display: none;
+justify-content: center;
+align-items: center;
+padding: 10px;
+background-color: rgb(255, 255, 255);
+cursor: pointer;
+}
+.modal__carousel-toggle button,
+.modal__carousel-toggle a {
+height: 24px;
+cursor: pointer;
+}
+.modal__carousel-navigation {
+display: inline-block;
+height: 12px;
+width: 12px;
+margin-right: 5px;
+margin-left: 5px;
+border-radius: 50%;
+border: 1px solid #8F9BA2;
+}
+.modal__carousel-navigation.is-active {
+background-color: #8F9BA2;
+}
+.modal__cross-mobile {
+display: none !important;
+}
+/*Phones*/
+@media (max-width: 900px) { 
+.modal {
+height: auto;
+max-width: 330px;
+flex-basis: 330px;
+margin: auto;
+}
+.modal__slide {
+display: flex;
+flex-direction: column;
+height: auto;
+}
+.modal__cross-mobile {
+border-radius: 50%;
+background: white;
+display: flex !important;
+justify-content: center;
+padding: 1px;
+}
+.modal__cross-web.modal__cross-web-content {
+display: none !important;
+}
+.modal__cross-web.close-btn.modal__cross-web-slide {
+display: block !important;
+}
+.modal__image {
+height: 330px;
+flex-basis: 330px;
+}
+.modal__title,
+.modal__sub-title {
+margin-bottom: 8px;
+}
+.modal__title {
+font-size: 23px;
+text-align: left;
+}
+.modal__text {
+text-align: left;
+}
+.modal__content {
+display: flex;
+flex-direction: column;
+position: relative;
+height: auto;
+max-width: 330px;
+flex-basis: auto;
+padding: 30px;
+background-color: #293B4A;
+}
+.modal__button-wrap {
+display: flex;
+margin-top: 24px;
+margin-left: 0px;
+justify-content: space-between;
+}
+.modal__btn {
+width: 140px;
+padding: 8px 8px;
+}
+.modal__carousel-toggle {
+background-color: transparent;
+}
+.modal__carousel-navigation.is-active {
+background-color: white;
+}
+.modal__btn--main {
+margin-left: 0px;
+}
+}
+@media (orientation: landscape) and (max-width: 900px) {
+.modal {
+max-width: 660px;
+flex-basis: 660px;
+}
+.modal__slide {
+display: flex;
+flex-direction: row;
+height: 330px;
+max-width: 900px;
+flex-basis: 900px;
+margin: auto;
+}
+.modal__cross {
+right: none;
+left: 14px;
+}
+}
+@media (orientation: landscape) and (max-width: 569px) {
+.modal {
+max-width: 568px;
+flex-basis: 568px;
+}
+.overlay {
+overflow-y: scroll;
+}
+}
+@media (max-width: 320px) {
+.overlay {
+overflow-y: scroll;
+}
+}
+&lt;/style&gt;   
+     &lt;div class=&quot;overlay&quot;&gt; 
+      &lt;div class=&quot;modal&quot;&gt; &lt;button class=&quot;close-btn modal__cross modal__cross-web modal__cross-web-slide&quot; wzrk_c2a=&quot;&quot;&gt; 
+        &lt;svg width=&quot;34&quot; height=&quot;34&quot; viewbox=&quot;0 0 34 34&quot; fill=&quot;none&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot;&gt; &lt;path fill-rule=&quot;evenodd&quot; clip-rule=&quot;evenodd&quot; d=&quot;M14.4175 16.8419L8.51467 10.9391C7.8452 10.2696 7.8452 9.18422 8.51467 8.51475C9.18414 7.84528 10.2696 7.84528 10.939 8.51475L16.8418 14.4176L22.7446 8.51475C23.4141 7.84528 24.4995 7.84528 25.169 8.51475C25.8385 9.18422 25.8385 10.2696 25.169 10.9391L19.2662 16.8419L25.169 22.7447C25.8385 23.4142 25.8385 24.4996 25.169 25.1691C24.4995 25.8386 23.4141 25.8386 22.7446 25.1691L16.8418 19.2663L10.939 25.1691C10.2696 25.8386 9.18414 25.8386 8.51467 25.1691C7.8452 24.4996 7.8452 23.4142 8.51467 22.7447L14.4175 16.8419Z&quot; fill=&quot;#A8B3B8&quot; /&gt; 
+        &lt;/svg&gt; &lt;/button&gt; 
+       &lt;div class=&quot;siema&quot;&gt; &lt;!-- first page --&gt; 
+        &lt;div class=&quot;modal__slide&quot;&gt; 
+         &lt;div class=&quot;modal__image&quot; style=&quot;background-image: url('https://via.placeholder.com/450')&quot;&gt;
+          &lt;img src=&quot;https://adventus.io/wp-content/uploads/2022/02/slide_1.svg&quot;&gt;
+         &lt;/div&gt; 
+         &lt;div class=&quot;modal__content&quot;&gt; 
+          &lt;h1 class=&quot;modal__title&quot;&gt;Smarter, faster &amp; easier recruiting — All at your fingertips.&lt;/h1&gt; 
+          &lt;p class=&quot;modal__text&quot;&gt;Take a super quick tour and get acquainted with the Adventus.io platform.&lt;/p&gt; 
+          &lt;div class=&quot;modal__button-wrap&quot;&gt; &lt;a class=&quot;modal__btn modal__btn--main&quot; href=&quot;#&quot; onclick=&quot;goToSlide(1);&quot; wzrk_c2a=&quot;&quot;&gt;Next&lt;/a&gt; 
+          &lt;/div&gt; 
+         &lt;/div&gt; 
+        &lt;/div&gt; &lt;!-- second page --&gt; 
+        &lt;div class=&quot;modal__slide&quot;&gt; 
+         &lt;div class=&quot;modal__image&quot; style=&quot;background-image: url('https://via.placeholder.com/450')&quot;&gt;
+          &lt;img src=&quot;https://adventus.io/wp-content/uploads/2022/02/slide_2.svg&quot;&gt;
+         &lt;/div&gt; 
+         &lt;div class=&quot;modal__content&quot;&gt; 
+          &lt;h1 class=&quot;modal__title&quot;&gt;24/7 support from real people&lt;/h1&gt; 
+          &lt;p class=&quot;modal__text&quot;&gt;Access destination trainings and get assist ance with student admissions — anytime, anywhere.&lt;/p&gt; 
+          &lt;div class=&quot;modal__button-wrap&quot;&gt; &lt;a class=&quot;modal__btn modal__btn--main&quot; href=&quot;#&quot; onclick=&quot;goToSlide(2);&quot; wzrk_c2a=&quot;&quot;&gt;Next&lt;/a&gt; 
+          &lt;/div&gt; 
+         &lt;/div&gt; 
+        &lt;/div&gt; &lt;!-- third page --&gt; 
+        &lt;div class=&quot;modal__slide&quot;&gt; 
+         &lt;div class=&quot;modal__image&quot; style=&quot;background-image: url('https://via.placeholder.com/450')&quot;&gt;
+          &lt;img src=&quot;https://adventus.io/wp-content/uploads/2022/02/slide_3.svg&quot;&gt;
+         &lt;/div&gt; 
+         &lt;div class=&quot;modal__content&quot;&gt; 
+          &lt;h1 class=&quot;modal__title&quot;&gt;Lodge applications in less than 24 hours.&lt;/h1&gt; 
+          &lt;p class=&quot;modal__text&quot;&gt;Usually it’s even faster — 80% of applications are lodged in under 3 hours and we’ve had 30,000+ to date!&lt;/p&gt; 
+          &lt;div class=&quot;modal__button-wrap&quot;&gt; &lt;a class=&quot;modal__btn modal__btn--main&quot; href=&quot;#&quot; onclick=&quot;goToSlide(3);&quot; wzrk_c2a=&quot;&quot;&gt;Next&lt;/a&gt; 
+          &lt;/div&gt; 
+         &lt;/div&gt; 
+        &lt;/div&gt; &lt;!-- fourth page --&gt; 
+        &lt;div class=&quot;modal__slide&quot;&gt; 
+         &lt;div class=&quot;modal__image&quot; style=&quot;background-image: url('https://via.placeholder.com/450')&quot;&gt;
+          &lt;img src=&quot;https://adventus.io/wp-content/uploads/2022/02/slide_4.svg&quot;&gt;
+         &lt;/div&gt; 
+         &lt;div class=&quot;modal__content&quot;&gt; 
+          &lt;h1 class=&quot;modal__title&quot;&gt;Get 100% of your commission.&lt;/h1&gt; 
+          &lt;p class=&quot;modal__text&quot;&gt;Boost your earnings by receiving all of your commission* and access finance support when you need it. *on selected plans only&lt;/p&gt; 
+          &lt;div class=&quot;modal__button-wrap&quot;&gt; &lt;a class=&quot;modal__btn modal__btn--main&quot; href=&quot;#&quot; onclick=&quot;goToSlide(4);&quot; wzrk_c2a=&quot;&quot;&gt;Next&lt;/a&gt; 
+          &lt;/div&gt; 
+         &lt;/div&gt; 
+        &lt;/div&gt; &lt;!-- fifth page --&gt; 
+        &lt;div class=&quot;modal__slide&quot;&gt; 
+         &lt;div class=&quot;modal__image&quot; style=&quot;background-image: url('https://via.placeholder.com/450')&quot;&gt;
+          &lt;img src=&quot;https://adventus.io/wp-content/uploads/2022/02/slide_5.svg&quot;&gt;
+         &lt;/div&gt; 
+         &lt;div class=&quot;modal__content&quot;&gt; 
+          &lt;h1 class=&quot;modal__title&quot;&gt;Access the world’s best institutions.&lt;/h1&gt; 
+          &lt;p class=&quot;modal__text&quot;&gt;With 1600+ institutions in 35+ study, you’ll match students with the right courses — every time.&lt;/p&gt; 
+          &lt;div class=&quot;modal__button-wrap&quot;&gt; &lt;a class=&quot;modal__btn modal__btn--main&quot; href=&quot;#&quot; onclick=&quot;goToSlide(5);&quot; wzrk_c2a=&quot;&quot;&gt;Next&lt;/a&gt; 
+          &lt;/div&gt; 
+         &lt;/div&gt; 
+        &lt;/div&gt; &lt;!-- sixth page --&gt; 
+        &lt;div class=&quot;modal__slide&quot;&gt; 
+         &lt;div class=&quot;modal__image&quot; style=&quot;background-image: url('https://via.placeholder.com/450')&quot;&gt;
+          &lt;img src=&quot;https://adventus.io/wp-content/uploads/2022/02/slide_6.svg&quot;&gt;
+         &lt;/div&gt; 
+         &lt;div class=&quot;modal__content&quot;&gt; 
+          &lt;h1 class=&quot;modal__title&quot;&gt;Get searching!&lt;/h1&gt; 
+          &lt;p class=&quot;modal__text&quot;&gt;Change the way you recruit interational students today.&lt;/p&gt; 
+          &lt;div class=&quot;modal__button-wrap&quot;&gt; &lt;a class=&quot;modal__btn modal__btn--main&quot; href=&quot;https://app.adventus.io/course-search&quot; target=&quot;_blank&quot; wzrk_c2a=&quot;&quot;&gt;Course Search&lt;/a&gt; 
+          &lt;/div&gt; 
+         &lt;/div&gt; 
+        &lt;/div&gt; 
+       &lt;/div&gt; 
+       &lt;div class=&quot;modal__carousel-toggle&quot;&gt; &lt;button class=&quot;prev&quot; type=&quot;button&quot; wzrk_c2a=&quot;&quot;&gt; 
+         &lt;svg width=&quot;8&quot; height=&quot;11&quot; viewbox=&quot;0 0 8 11&quot; fill=&quot;none&quot; xmlns=&quot;https://www.w3.org/2000/svg&quot;&gt; &lt;path d=&quot;M0.894332 5.86154L5.28285 10.1129C5.58294 10.4067 6.07343 10.4067 6.37673 10.1129L7.10602 9.4064C7.40932 9.11569 7.40932 8.64054 7.10602 8.34669L3.99532 5.33327L7.10602 2.31982C7.40932 2.02911 7.40932 1.55395 7.10602 1.2601L6.37673 0.553642C6.07664 0.259789 5.58615 0.259789 5.28285 0.553642L0.894332 4.80497C0.590995 5.09882 0.590995 5.57394 0.894332 5.86154Z&quot; fill=&quot;#8F9BA2&quot; /&gt; 
+         &lt;/svg&gt; &lt;/button&gt; &lt;span class=&quot;modal__carousel-navigation js-slide-toggle is-active&quot; id=&quot;js-slide-one-toggle&quot;&gt;&lt;/span&gt; &lt;span class=&quot;modal__carousel-navigation js-slide-toggle&quot; id=&quot;js-slide-two-toggle&quot;&gt;&lt;/span&gt; &lt;span class=&quot;modal__carousel-navigation js-slide-toggle&quot; id=&quot;js-slide-three-toggle&quot;&gt;&lt;/span&gt; &lt;span class=&quot;modal__carousel-navigation js-slide-toggle&quot; id=&quot;js-slide-four-toggle&quot;&gt;&lt;/span&gt; &lt;span class=&quot;modal__carousel-navigation js-slide-toggle&quot; id=&quot;js-slide-five-toggle&quot;&gt;&lt;/span&gt; &lt;span class=&quot;modal__carousel-navigation js-slide-toggle&quot; id=&quot;js-slide-six-toggle&quot;&gt;&lt;/span&gt; &lt;button class=&quot;next&quot; type=&quot;button&quot; wzrk_c2a=&quot;&quot;&gt; 
+         &lt;svg width=&quot;8&quot; height=&quot;11&quot; viewbox=&quot;0 0 8 11&quot; fill=&quot;none&quot; xmlns=&quot;https://www.w3.org/2000/svg&quot;&gt; &lt;path d=&quot;M7.10591 4.80497L2.7174 0.553642C2.41731 0.259789 1.92682 0.259789 1.62351 0.553642L0.894227 1.2601C0.590922 1.55081 0.590922 2.02596 0.894227 2.31982L4.00492 5.33324L0.894227 8.34669C0.590922 8.6374 0.590922 9.11255 0.894227 9.4064L1.62351 10.1129C1.9236 10.4067 2.41409 10.4067 2.7174 10.1129L7.10591 5.86154C7.40925 5.56768 7.40925 5.09256 7.10591 4.80497Z&quot; fill=&quot;#8F9BA2&quot; /&gt; 
+         &lt;/svg&gt; &lt;/button&gt; 
+       &lt;/div&gt; 
+      &lt;/div&gt; 
+     &lt;/div&gt; &lt;!-- siema.min.js --&gt; 
+     &lt;script src=&quot;https://appboy-images.com/appboy/communication/assets/code_assets/files/5f2d589683566823fc373ec4/original.js?1596807318&quot;&gt;&lt;/script&gt; &lt;!-- clevertap.min.js --&gt; 
+     &lt;script src=&quot;https://d2r1yp2w7bby2u.cloudfront.net/js/clevertap.min.js&quot;&gt;&lt;/script&gt; 
+     &lt;script&gt;
+var btn = document.querySelector('.close-btn');
+var overlay = window.parent.document.getElementById('intentOpacityDiv');
+var wrapper = window.parent.document.getElementById('intentPreview');
+btn.addEventListener('click', closePopUp);
+function closePopUp() { 
+setTimeout(() =&gt; {
+overlay.remove(); 
+wrapper.remove();
+}, 0); 
+}
+
+const prev = document.querySelector('.prev');
+const next = document.querySelector('.next');
+const slideOneToggle = document.getElementById('js-slide-one-toggle');
+const slideTwoToggle = document.getElementById('js-slide-two-toggle');
+const slideThreeToggle = document.getElementById('js-slide-three-toggle');
+const slideFourToggle = document.getElementById('js-slide-four-toggle');
+const slideFiveToggle = document.getElementById('js-slide-five-toggle');
+const slideSixToggle = document.getElementById('js-slide-six-toggle');
+const slideToggles = document.querySelectorAll('.js-slide-toggle');
+const mySiema = new Siema({
+duration: 350,
+loop: true,
+onChange: () =&gt; updateCurrentSlideState(),
+});
+
+function updateCurrentSlideState() {
+slideToggles.forEach((slideToggle, i) =&gt; {
+if (mySiema.currentSlide === i) {
+slideToggle.classList.add('is-active');
+} else {
+slideToggle.classList.remove('is-active');
+}
+})
+}
+
+function goToSlide(slideNumber) {
+mySiema.goTo(slideNumber);
+}
+
+function nextByKeyDown(event) {
+if (event.key === 'ArrowRight') {
+mySiema.next(1);
+}
+if (event.key === 'ArrowLeft') {
+mySiema.prev(1);
+}
+}
+
+prev.addEventListener('click', () =&gt; mySiema.prev(1));
+next.addEventListener('click', () =&gt; mySiema.next(1));
+slideOneToggle.addEventListener('click', () =&gt; goToSlide(0));
+slideTwoToggle.addEventListener('click', () =&gt; goToSlide(1));
+slideThreeToggle.addEventListener('click', () =&gt; goToSlide(2));
+slideFourToggle.addEventListener('click', () =&gt; goToSlide(3));
+slideFiveToggle.addEventListener('click', () =&gt; goToSlide(4));
+slideSixToggle.addEventListener('click', () =&gt; goToSlide(5));
+document.addEventListener('keydown', nextByKeyDown);
+&lt;/script&gt;  
+    &lt;/div&gt;
+   &lt;/div&gt;
+  &lt;/div&gt;
+ &lt;script&gt;
+      const ct__camapignId = '5135_20260708';
+      const ct__formatVal = (v) =&gt; {
+          return v &amp;&amp; v.trim().substring(0, 20);
+      }
+      const ct__parentOrigin =  window.parent.origin;
+      document.body.addEventListener('click', (event) =&gt; {
+        const elem = event.target.closest?.('a[wzrk_c2a], button[wzrk_c2a]');
+        if (elem) {
+            const {innerText, id, name, value, href} = elem;
+            const clickAttr = elem.getAttribute('onclick') || elem.getAttribute('click');
+            const onclickURL = clickAttr?.match(/(window.open)[(](&quot;|')(.*)(&quot;|',)/)?.[3] || clickAttr?.match(/(location.href *= *)(&quot;|')(.*)(&quot;|')/)?.[3];
+            const props = {innerText, id, name, value};
+            let msgCTkv = Object.keys(props).reduce((acc, c) =&gt; {
+                const formattedVal = ct__formatVal(props[c]);
+                formattedVal &amp;&amp; (acc['wzrk_click_' + c] = formattedVal);
+                return acc;
+            }, {});
+            if(onclickURL) { msgCTkv['wzrk_click_' + 'url'] = onclickURL; }
+            if(href) { msgCTkv['wzrk_click_' + 'c2a'] = href; }
+            const notifData = { msgId: ct__camapignId, msgCTkv, pivotId: 'wzrk_default' };
+            window.parent.clevertap.renderNotificationClicked(notifData);
+        }
+      });
+      &lt;/script&gt;
+    
+&lt;/body&gt;
+&lt;/html&gt;" cd_frame_id_="c78a9a0e682768381fb887dd787f5dd3"></iframe>
+  (Session info: chrome=150.0.7871.100)
+Build info: version: '4.34.0', revision: '707dcb4246*'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.17.0-35-generic', java.version: '21.0.11'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f348d1e2b6ab1a964a21945440de175d, clickElement {id=f.8FBF282282D19260558E99176F2C3BA5.d.A775A37D0E55073EBDF4B56EE55D1838.e.222}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 150.0.7871.100, chrome: {chromedriverVersion: 150.0.7871.49 (7ab03afd1c99..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:45745}, goog:processID: 127250, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:45745/devtoo..., se:cdpVersion: 150.0.7871.100, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on linux (f348d1e2b6ab1a964a21945440de175d)] -> xpath: //div[contains(@class,'adv-side-nav-item__collapse-button')]]
+Session ID: f348d1e2b6ab1a964a21945440de175d
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+<div class="test-content scrollable">
+<div class="test-content-tools">
+<ul><li><a class="back-to-test" href="#"><i class="fa fa-arrow-left"></i></a></li></ul>
+</div>
+<div class="test-content-detail"><div class="detail-body"></div></div>
+</div></div>
+<div class="container-fluid p-4 view dashboard-view">
+<div class="row">
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Started</p>
+<h3>Jul 8, 2026 05:20:04 PM</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Ended</p>
+<h3>Jul 8, 2026 05:20:21 PM</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-pass">Tests Passed</p>
+<h3>0</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-fail">Tests Failed</p>
+<h3>1</h3>
+</div></div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-6">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Tests</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='parent-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='0%'>
+<b>0</b> tests passed
+</small>
+</div>
+<div>
+<small data-tooltip='100%'><b>1</b> tests failed,
+<b>0</b> skipped, <b data-tooltip='0%'>0</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Log events</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='events-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='0%'><b>0</b> events passed</small></div>
+<div>
+<small data-tooltip='50%'><b>1</b> events failed,
+<b data-tooltip='%'>1</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="row"><div class="col-md-12">
+<div class="card"><div class="card-header"><p>Timeline</p></div>
+<div class="card-body pt-0"><div>
+<canvas id="timeline" height="120"></canvas>
+</div></div>
+</div>
+</div></div>
+<script>
+var timeline = {
+"firststudent":0.317
+};
+</script>
+<div class="row">
+<div class="col-lg-6 col-md-12 sysenv-container">
+<div class="card">
+<div class="card-header"><p>System/Environment</p></div>
+<div class="card-body pb-0 pt-0"><table class="table table-sm table-bordered">
+<thead><tr class="bg-gray"><th>Name</th><th>Value</th></tr></thead>
+<tbody>
+<tr>
+<td>Application</td>
+<td>recruiterportal</td>
+</tr>
+<tr>
+<td>Module</td>
+<td>Admin</td>
+</tr>
+<tr>
+<td>Sub Module</td>
+<td>Recruiter</td>
+</tr>
+<tr>
+<td>Tushar</td>
+<td>adventus-user</td>
+</tr>
+<tr>
+<td>Environemnt</td>
+<td>QA</td>
+</tr>
+<tr>
+<td>Operating System</td>
+<td>ubuntu</td>
+</tr>
+<tr>
+<td>Browser</td>
+<td>chrome</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</div>
+</div>
+</div>
+<script>
+var statusGroup = {
+parentCount: 5,
+passParent: 0,
+failParent: 1,
+warningParent: 0,
+skipParent: 0,
+childCount: 5,
+passChild: 0,
+failChild: 0,
+warningChild: 0,
+skipChild: 0,
+infoChild: 0,
+grandChildCount: 5,
+passGrandChild: 0,
+failGrandChild: 0,
+warningGrandChild: 0,
+skipGrandChild: 0,
+infoGrandChild: 0,
+eventsCount: 5,
+passEvents: 0,
+failEvents: 1,
+warningEvents: 0,
+skipEvents: 0,
+infoEvents: 1
+};
+</script>        </div>
+      </div>
+    </div>
+  </div>
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@c05cd28cde1617b9d0c05a831daff6cb97fd9fd5/spark/js/spark-script.js"></script>
+<script type="text/javascript"></script></body>
+</html>

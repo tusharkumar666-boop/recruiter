@@ -1,6 +1,7 @@
-package pageobjects;
+package pages;
 
 import java.time.Duration;
+import base.BasePage;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
@@ -81,45 +82,43 @@ public class AddStudent extends BasePage {
 	}
 
 	public void firstname(String fname) {
-		firstnamefield.sendKeys(fname);
+		 wait.sendKeys(firstnamefield, fname);
 	}
 
 	public void lastname(String lname) {
-		lastnamefield.sendKeys(lname);
+		wait.sendKeys(lastnamefield, lname);
 	}
 
 	public void clickdropdown() {
-		drpclick.click();
+		wait.click(drpclick);
 	}
 
 	public void fieldsearch() {
-		searchfield.click();
+		wait.click(searchfield);
 	}
 
 	public void result() {
-		searchresult.click();
+		 wait.click(searchresult);
 	}
 
 	public void phnumberfield(String number) {
-		phonenumberfield.sendKeys(number);
+		wait.sendKeys(phonenumberfield, number);
 	}
 
 	public void fieldemail(String email) {
-		emailfield.sendKeys(email);
+		wait.sendKeys(emailfield, email);
 	}
 
 	public void cousellornumber(String phnumber) {
 		counsellornumber.sendKeys(phnumber);
 	}
 
-
 	public void svecontinuebtn() {
-		sveandcontinue.click();
+		 wait.click(sveandcontinue);
 	}
 
 	public void eduhigh() {
-		wait.waitforClickable(highesteduclick);
-		highesteduclick.click();
+		wait.click(highesteduclick);
 	}
 
 	public void highestfield() {
@@ -131,50 +130,50 @@ public class AddStudent extends BasePage {
 //		highesteducationdrop.click();
 //	}
 	public void educationselect() {
-		wait.waitForVisibility(highesteducationselect);
-	    highesteducationselect.click();
-//		highesteducationselect.click();
+		wait.click(highesteducationselect);
 	}
 
 	public void enterCompletionDate(String date) {
-		completionyear.sendKeys(date);
+		 wait.sendKeys(completionyear, date);
 	}
 
 	public void clickgrading() {
-		clickgradingsystem.click();
+		wait.click(clickgradingsystem);
 	}
 
 	public void gradingdrop() {
-		selectgradingdropdwn.click();
+		wait.click(selectgradingdropdwn);
 	}
 
 	public void gradingselect() {
-		selectgradingsystem.click();
+		wait.click(selectgradingsystem);
 	}
 
 	public void clickintended() {
-		clickintendedarea.click();
+		wait.click(clickintendedarea);
 	}
 
 	public void studyselect() {
-		intendedstudyselect.click();
+		wait.click(intendedstudyselect);
 	}
 
 	public void preferedclick() {
-		preferreddestinationclick.click();
+		 wait.click(preferreddestinationclick);
 	}
 
 	public void selectprefereddestination() {
-		preferreddestinationselect.click();
+		wait.click(preferreddestinationselect);
 	}
 
 	public void svebtn() {
-		sveexitbtn.click();
+		wait.click(sveexitbtn);
 	}
 
 	public void completeprofile() {
-		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
-		wait.until(ExpectedConditions.elementToBeClickable(completeprofilebtn)).click();
+		wait.click(completeprofilebtn);
+		
+//		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+//		wait.until(ExpectedConditions.elementToBeClickable(completeprofilebtn)).click();
 
 	}
 

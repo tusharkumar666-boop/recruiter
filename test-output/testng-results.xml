@@ -1,25 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+<testng-results ignored="4" total="5" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-07-03T17:42:29 IST" name="Suite" finished-at="2026-07-03T17:43:03 IST" duration-ms="33596">
+  <suite started-at="2026-07-13T17:41:15 IST" name="Failed suite [Default suite]" finished-at="2026-07-13T17:41:34 IST" duration-ms="18788">
     <groups>
     </groups>
-    <test started-at="2026-07-03T17:42:29 IST" name="Test" finished-at="2026-07-03T17:43:03 IST" duration-ms="33596">
-      <class name="testcases.AddStudentTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:testcases.AddStudentTest@397fbdb]" started-at="2026-07-03T17:42:30 IST" name="setup" finished-at="2026-07-03T17:42:32 IST" duration-ms="2320" status="PASS">
+    <test started-at="2026-07-13T17:41:15 IST" name="Default test(failed)" finished-at="2026-07-13T17:41:34 IST" duration-ms="18788">
+      <class name="tests.LoginTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@7b2bbc3]" started-at="2026-07-13T17:41:15 IST" name="setup" finished-at="2026-07-13T17:41:18 IST" duration-ms="3636" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="verifyaddstudentwithvalidcred()[pri:0, instance:testcases.AddStudentTest@397fbdb]" started-at="2026-07-03T17:42:32 IST" name="verifyaddstudentwithvalidcred" finished-at="2026-07-03T17:43:03 IST" duration-ms="31047" status="PASS">
+        <test-method signature="verifyLoginwithValidCreds()[pri:5, instance:tests.LoginTest@7b2bbc3]" started-at="2026-07-13T17:41:18 IST" name="verifyLoginwithValidCreds" finished-at="2026-07-13T17:41:33 IST" duration-ms="15053" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- verifyaddstudentwithvalidcred -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.AddStudentTest@397fbdb]" started-at="2026-07-03T17:43:03 IST" name="tearDown" finished-at="2026-07-03T17:43:03 IST" duration-ms="81" status="PASS">
+        </test-method> <!-- verifyLoginwithValidCreds -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@7b2bbc3]" started-at="2026-07-13T17:41:33 IST" name="tearDown" finished-at="2026-07-13T17:41:34 IST" duration-ms="79" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-      </class> <!-- testcases.AddStudentTest -->
-    </test> <!-- Test -->
-  </suite> <!-- Suite -->
+      </class> <!-- tests.LoginTest -->
+    </test> <!-- Default test(failed) -->
+  </suite> <!-- Failed suite [Default suite] -->
 </testng-results>
