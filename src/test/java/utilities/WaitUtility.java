@@ -25,4 +25,15 @@ public class WaitUtility {
 		wait.until(ExpectedConditions.elementToBeClickable(element));
 	}
 
+	public void click(WebElement element) {
+		waitforClickable(element);
+		element.click();
+	}
+
+	public void sendKeys(WebElement element, String text) {
+		waitForVisibility(element);
+		element.clear();
+		element.sendKeys(text);
+	}
+
 }

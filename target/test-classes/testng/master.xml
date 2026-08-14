@@ -4,7 +4,7 @@
 
 	<listeners>
 
-		<listener class-name="utilities.ExtentReportManager"></listener>
+		<listener class-name="listeners.ExtentReportManager"></listener>
 
 
 	</listeners>
@@ -16,7 +16,7 @@
 
 
 		<classes>
-			<class name="testcases.AddStudentTest" />
+			<class name="tests.AllStudentsTest" />
 
 		</classes>
 	</test> <!--

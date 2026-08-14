@@ -1,17 +1,18 @@
-package testcases;
+package tests;
 
+import org.testng.Assert;
 import org.testng.annotations.Test;
 
-import pageobjects.AddStudent;
-import pageobjects.BaseClass;
-import pageobjects.Loginpage;
+import base.BaseClass;
+import pages.AddStudent;
+import pages.LoginPage;
 import utilities.RandomDataGenerator;
 
 public class AddStudentTest extends BaseClass {
 
 	@Test
 	public void verifyaddstudentwithvalidcred() throws InterruptedException {
-		Loginpage lp = new Loginpage(driver);
+		LoginPage lp = new LoginPage(driver);
 
 		lp.fieldemail(p.getProperty("validemail"));
 		lp.fieldpwd(p.getProperty("validpassword"));
@@ -19,6 +20,9 @@ public class AddStudentTest extends BaseClass {
 		lp.btnnext();
 		lp.btnskip();
 		Thread.sleep(3000);
+		String heading = lp.getheading();
+		System.out.println("Dashboard heading is " + heading);
+		Assert.assertTrue(heading.contains("Counsellor"));
 
 		AddStudent as = new AddStudent(driver);
 //		 for (int i = 1; i <= 5; i++)
